@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nexora AI | Business Automation Platform</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#020617;
+overflow-x:hidden;
+}
+
+.glow{
+position:absolute;
+border-radius:9999px;
+filter:blur(120px);
+opacity:.25;
+}
+
+.hero-grid{
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+background-size:50px 50px;
+}
+
+.gradient-text{
+background:linear-gradient(to right,#22d3ee,#60a5fa,#22d3ee);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+</style>
+
+</head>
+
+<body class="text-white">
+
+<!-- Background -->
+<div class="fixed inset-0 -z-10">
+<div class="glow w-[500px] h-[500px] bg-cyan-500 top-0 left-0"></div>
+<div class="glow w-[500px] h-[500px] bg-blue-500 bottom-0 right-0"></div>
+</div>
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full z-50">
+<div class="max-w-7xl mx-auto px-6 py-5">
+
+<div class="bg-slate-900/70 backdrop-blur-xl border border-slate-800 rounded-2xl px-8 py-4 flex items-center justify-between">
+
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-cyan-500 flex items-center justify-center font-black text-black">N</div>
+<h1 class="text-2xl font-bold">Nexora <span class="text-cyan-400">AI</span></h1>
+</div>
+
+<!-- Links -->
+<div class="hidden md:flex items-center gap-8">
+<a href="#features">Features</a>
+<a href="#pricing">Pricing</a>
+<a href="#testimonials">Reviews</a>
+<a href="#contact">Contact</a>
+</div>
+<!-- Buttons -->
+<div class="flex gap-3">
+<a href="/login" class="px-5 py-2 border border-slate-700 rounded-xl">Login</a>
+<a href="/signup" class="px-5 py-2 bg-cyan-500 rounded-xl text-black font-semibold">Get Started</a>
+</div>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center hero-grid">
+<div class="max-w-7xl mx-auto px-6 w-full">
+
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+
+<!-- Left -->
+<div>
+<div class="inline-flex px-4 py-2 rounded-full border border-cyan-500/40 bg-cyan-500/10 mb-8">
+🚀 AI Powered Business Automation
+</div>
+
+<h1 class="text-6xl lg:text-8xl font-black leading-tight mb-8">
+Transform Your <span class="gradient-text">Business With AI</span>
+</h1>
+
+<p class="text-slate-400 text-xl mb-10">
+Manage customers, automate workflows, generate reports, track analytics, and grow your business.
+</p>
+
+<div class="flex gap-4">
+<a href="/signup" class="px-8 py-4 bg-cyan-500 text-black rounded-2xl font-bold">Start Free</a>
+<a href="#features" class="px-8 py-4 border border-slate-700 rounded-2xl">View Features</a>
+</div>
+
+</div>
+
+<!-- Right Dashboard -->
+<div class="bg-slate-900/80 border border-slate-800 rounded-3xl p-6">
+
+<h3 class="text-xl font-bold mb-6">Nexora Dashboard</h3>
+
+<div class="grid grid-cols-2 gap-4 mb-6">
+
+<div class="bg-slate-800 p-5 rounded-2xl">
+<p class="text-slate-400">Revenue</p>
+<h4 class="text-3xl font-bold">$45K</h4>
+<p class="text-green-400">+18%</p>
+</div>
+
+<div class="bg-slate-800 p-5 rounded-2xl">
+<p class="text-slate-400">Customers</p>
+<h4 class="text-3xl font-bold">1,250</h4>
+<p class="text-cyan-400">+12%</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TRUSTED -->
+<section class="py-20 border-t border-slate-800">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-slate-500 uppercase mb-12">Trusted By Growing Businesses Worldwide</p>
+
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8 text-slate-400 text-xl">
+<div>Microsoft</div>
+<div>Google</div>
+<div>Amazon</div>
+<div>Meta</div>
+<div>OpenAI</div>
+</div>
+
+</div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="py-32">
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h2 class="text-5xl font-black mb-6">Powerful Features</h2>
+<p class="text-slate-400 mb-16">Everything you need to scale your business</p>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<h3 class="text-2xl font-bold mb-4">AI Assistant</h3>
+<p class="text-slate-400">Generate emails and reports instantly</p>
+</div>
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<h3 class="text-2xl font-bold mb-4">CRM Management</h3>
+<p class="text-slate-400">Manage leads and customers easily</p>
+</div>
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<h3 class="text-2xl font-bold mb-4">Analytics</h3>
+<p class="text-slate-400">Track growth in real time</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="py-32">
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h2 class="text-5xl font-black mb-16">Simple Pricing</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<h3 class="text-3xl font-bold">Starter</h3>
+<p class="text-4xl my-6">$0</p>
+<p class="text-slate-400">Basic CRM & AI tools</p>
+</div>
+
+<div class="bg-cyan-500 text-black p-8 rounded-3xl scale-105">
+<h3 class="text-3xl font-bold">Pro</h3>
+<p class="text-4xl my-6">$19/mo</p>
+<p>Advanced AI + Reports</p>
+</div>
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<h3 class="text-3xl font-bold">Enterprise</h3>
+<p class="text-4xl my-6">Custom</p>
+<p class="text-slate-400">Full access + API</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-32 bg-slate-900/40">
+<div class="max-w-7xl mx-auto px-6 text-center">
+
+<h2 class="text-5xl font-black mb-16">Loved By Businesses</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<p class="text-slate-400">"Improved productivity by 60%"</p>
+<h4 class="mt-6 font-bold">Sarah Johnson</h4>
+</div>
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<p class="text-slate-400">"Best AI CRM platform"</p>
+<h4 class="mt-6 font-bold">Michael Brown</h4>
+</div>
+
+<div class="bg-slate-900 p-8 rounded-3xl border border-slate-800">
+<p class="text-slate-400">"Amazing analytics dashboard"</p>
+<h4 class="mt-6 font-bold">David Wilson</h4>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="py-32 text-center">
+<div class="max-w-4xl mx-auto px-6">
+
+<div class="bg-slate-900 border border-slate-800 rounded-3xl p-16">
+
+<h2 class="text-5xl font-black mb-6">Ready To Grow With AI?</h2>
+<p class="text-slate-400 mb-10">Start automating your business today</p>
+
+<a href="/signup" class="px-10 py-4 bg-cyan-500 text-black font-bold rounded-2xl">
+Get Started Free
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="border-t border-slate-800">
+<div class="max-w-7xl mx-auto px-6 py-16">
+
+<div class="grid md:grid-cols-4 gap-10 text-slate-400">
+
+<div>
+<h2 class="text-2xl text-cyan-400 font-bold">Nexora AI</h2>
+<p class="mt-4">AI Business Automation Platform</p>
+</div>
+
+<div>
+<h3 class="font-bold mb-4">Product</h3>
+<p>CRM</p><p>AI Chat</p><p>Analytics</p>
+</div>
+
+<div>
+<h3 class="font-bold mb-4">Company</h3>
+<p>About</p><p>Careers</p><p>Contact</p>
+</div>
+
+<div>
+<h3 class="font-bold mb-4">Contact</h3>
+<p>support@nexora.ai</p>
+<p>+91 9876543210</p>
+</div>
+
+</div>
+
+<div class="text-center text-slate-500 mt-10 border-t border-slate-800 pt-6">
+© 2026 Nexora AI. All Rights Reserved.
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>

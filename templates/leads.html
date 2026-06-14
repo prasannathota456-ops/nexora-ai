@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora AI | Leads</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            font-family:'Inter',sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-white">
+
+<div class="min-h-screen p-8">
+
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row justify-between items-center mb-8 gap-4">
+
+        <div>
+            <h1 class="text-4xl font-bold">🎯 Leads Management</h1>
+            <p class="text-slate-400 mt-2">
+                Track, convert, and manage all business leads.
+            </p>
+        </div>
+
+        <a href="/crm"
+           class="bg-cyan-500 text-black px-6 py-3 rounded-xl font-bold hover:bg-cyan-400 transition">
+            ← Dashboard
+        </a>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="grid md:grid-cols-3 gap-6 mb-8">
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+            <p class="text-slate-400">Total Leads</p>
+            <h2 class="text-4xl font-bold mt-2">{{ total_leads }}</h2>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+            <p class="text-slate-400">Converted</p>
+            <h2 class="text-4xl font-bold mt-2 text-green-400">{{ customers }}</h2>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+            <p class="text-slate-400">Conversion Rate</p>
+            <h2 class="text-4xl font-bold mt-2 text-cyan-400">{{ conversion_rate }}%</h2>
+        </div>
+
+    </div>
+
+    <!-- Toolbar -->
+    <div class="flex flex-col md:flex-row justify-between gap-4 mb-6">
+
+        <input
+            id="leadSearch"
+            type="text"
+            placeholder="Search company, customer or email..."
+            class="bg-slate-900 border border-slate-700 rounded-xl px-5 py-3 w-full md:w-96 outline-none">
+
+        <a href="/crm"
+           class="bg-cyan-500 text-black px-6 py-3 rounded-xl font-semibold text-center">
+            ➕ Add New Lead
+        </a>
+
+    </div>
+
+    <!-- Leads Table -->
+    <div class="bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden">
+
+        <table class="w-full" id="leadTable">
+
+            <thead class="bg-slate-800">
+                <tr>
+                    <th class="text-left p-5">Company</th>
+                    <th class="text-left p-5">Customer</th>
+                    <th class="text-left p-5">Email</th>
+                    <th class="text-left p-5">Status</th>
+                    <th class="text-left p-5">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            {% for lead in leads %}
+
+            <tr class="border-t border-slate-800 hover:bg-slate-800/40">
+
+                <td class="p-5">{{ lead.company }}</td>
+
+                <td class="p-5">{{ lead.name }}</td>
+
+                <td class="p-5 text-cyan-400">{{ lead.email }}</td>
+
+                <td class="p-5">
+
+                    {% if lead.status == "Converted" %}
+
+                    <span class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full">
+                        Converted
+                    </span>
+
+                    {% elif lead.status == "Contacted" %}
+
+                    <span class="bg-yellow-500/20 text-yellow-400 px-3 py-1 rounded-full">
+                        Contacted
+                    </span>
+
+                    {% else %}
+
+                    <span class="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full">
+                        New Lead
+                    </span>
+
+                    {% endif %}
+
+                </td>
+
+                <td class="p-5 flex gap-3">
+
+                    {% if lead.status != "Converted" %}
+
+                    <a href="/convert/{{ lead.id }}"
+                       class="bg-green-500 hover:bg-green-600 text-black px-4 py-2 rounded-lg font-semibold">
+                        Convert
+                    </a>
+
+                    {% endif %}
+
+                    <a href="/delete-lead/{{ lead.id }}"
+                       class="bg-red-500 hover:bg-red-600 px-4 py-2 rounded-lg font-semibold">
+                        Delete
+                    </a>
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+            {% if not leads %}
+
+            <tr>
+                <td colspan="5" class="text-center p-10 text-slate-500">
+                    No leads available.
+                </td>
+            </tr>
+
+            {% endif %}
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script>
+const search = document.getElementById("leadSearch");
+
+search.addEventListener("keyup", function () {
+    const value = this.value.toLowerCase();
+
+    document.querySelectorAll("#leadTable tbody tr").forEach(row => {
+        row.style.display = row.innerText.toLowerCase().includes(value)
+            ? ""
+            : "none";
+    });
+});
+</script>
+
+</body>
+</html>

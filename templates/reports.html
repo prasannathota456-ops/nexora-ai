@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | Nexora AI</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <div>
+            <h1>📊 Reports Dashboard</h1>
+            <p>Business performance and analytics overview</p>
+        </div>
+
+        <div class="actions">
+            <a href="/crm" class="btn secondary">Dashboard</a>
+            <a href="/leads" class="btn primary">View Leads</a>
+        </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+
+        <div class="card">
+            <span>Total Leads</span>
+            <h2>{{ total_leads }}</h2>
+        </div>
+
+        <div class="card">
+            <span>Converted</span>
+            <h2 class="green">{{ converted }}</h2>
+        </div>
+
+        <div class="card">
+            <span>Customers</span>
+            <h2 class="cyan">{{ customers }}</h2>
+        </div>
+
+        <div class="card">
+            <span>Revenue</span>
+            <h2 class="purple">₹{{ revenue }}</h2>
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+
+        <div class="card">
+            <h3>Customer Growth</h3>
+            <canvas id="customerGrowthChart"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>Revenue Growth</h3>
+            <canvas id="revenueChart"></canvas>
+        </div>
+
+    </div>
+
+    <!-- Conversion -->
+    <div class="card">
+
+        <div class="progress-header">
+            <h3>Conversion Rate</h3>
+            <span>{{ conversion_rate }}%</span>
+        </div>
+
+        <div class="progress-bg">
+            <div class="progress-fill"
+                 style="width:{{ conversion_rate }}%;">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Summary -->
+    <div class="card">
+
+        <h3>Summary</h3>
+
+        <table>
+
+            <tr>
+                <th>Metric</th>
+                <th>Value</th>
+            </tr>
+
+            <tr>
+                <td>Total Leads</td>
+                <td>{{ total_leads }}</td>
+            </tr>
+
+            <tr>
+                <td>Converted</td>
+                <td>{{ converted }}</td>
+            </tr>
+
+            <tr>
+                <td>Customers</td>
+                <td>{{ customers }}</td>
+            </tr>
+
+            <tr>
+                <td>Revenue</td>
+                <td>₹{{ revenue }}</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+const customerData = [
+    5, 8, 12, 18, 25, 32,
+    40, 48, 55, 65, 75,
+    Number("{{ total_leads }}")
+];
+
+new Chart(document.getElementById("customerGrowthChart"), {
+    type: "line",
+    data: {
+        labels: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+        datasets: [{
+            data: customerData,
+            borderColor: "#06b6d4",
+            backgroundColor: "rgba(6,182,212,.15)",
+            fill: true,
+            tension: .4
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } }
+    }
+});
+
+const revenueData = [
+    1000,1500,2200,3000,4500,5200,
+    6500,7200,8500,9300,11000,
+    Number("{{ revenue }}")
+];
+
+new Chart(document.getElementById("revenueChart"), {
+    type: "bar",
+    data: {
+        labels: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+        datasets: [{
+            data: revenueData,
+            backgroundColor: "#8b5cf6",
+            borderRadius: 8
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } }
+    }
+});
+</script>
+
+</body>
+</html>

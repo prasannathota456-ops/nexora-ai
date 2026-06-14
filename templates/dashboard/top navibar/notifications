@@ -1,0 +1,210 @@
+<!-- NOTIFICATIONS DROPDOWN -->
+
+<div class="relative">
+
+    <!-- Notification Button -->
+    <button
+        class="relative p-3 bg-slate-800 hover:bg-slate-700 rounded-xl transition-all duration-300">
+
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6 text-white"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+
+            <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M15 17h5l-1.4-1.4A2 2 0 0118 14.17V11a6 6 0 10-12 0v3.17a2 2 0 01-.6 1.43L4 17h5m6 0a3 3 0 11-6 0m6 0H9"/>
+
+        </svg>
+
+        <!-- Badge -->
+        <span class="absolute top-2 right-2 flex h-3 w-3">
+
+            <span
+                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75">
+            </span>
+
+            <span
+                class="relative inline-flex rounded-full h-3 w-3 bg-cyan-500">
+            </span>
+
+        </span>
+
+    </button>
+
+    <!-- Dropdown -->
+    <div
+        class="absolute right-0 mt-4 w-96 bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl overflow-hidden">
+
+        <!-- Header -->
+        <div class="flex items-center justify-between p-5 border-b border-slate-800">
+
+            <h3 class="text-lg font-semibold text-white">
+                Notifications
+            </h3>
+
+            <span
+                class="px-3 py-1 text-xs bg-cyan-500/20 text-cyan-400 rounded-full">
+                4 New
+            </span>
+
+        </div>
+
+        <!-- Notification Items -->
+
+        <div class="max-h-96 overflow-y-auto">
+
+            <!-- Item -->
+
+            <div class="p-4 border-b border-slate-800 hover:bg-slate-800 transition">
+
+                <div class="flex gap-3">
+
+                    <div
+                        class="w-10 h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center">
+
+                        🚀
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-medium">
+                            New Customer Added
+                        </h4>
+
+                        <p class="text-slate-400 text-sm">
+                            Rahul joined Nexora CRM.
+                        </p>
+
+                        <span class="text-xs text-slate-500">
+                            2 minutes ago
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Item -->
+
+            <div class="p-4 border-b border-slate-800 hover:bg-slate-800 transition">
+
+                <div class="flex gap-3">
+
+                    <div
+                        class="w-10 h-10 rounded-xl bg-green-500/20 flex items-center justify-center">
+
+                        📈
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-medium">
+                            Revenue Increased
+                        </h4>
+
+                        <p class="text-slate-400 text-sm">
+                            Revenue grew by 18% this month.
+                        </p>
+
+                        <span class="text-xs text-slate-500">
+                            1 hour ago
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Item -->
+
+            <div class="p-4 border-b border-slate-800 hover:bg-slate-800 transition">
+
+                <div class="flex gap-3">
+
+                    <div
+                        class="w-10 h-10 rounded-xl bg-purple-500/20 flex items-center justify-center">
+
+                        🤖
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-medium">
+                            AI Report Generated
+                        </h4>
+
+                        <p class="text-slate-400 text-sm">
+                            Weekly business report is ready.
+                        </p>
+
+                        <span class="text-xs text-slate-500">
+                            Today
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Item -->
+
+            <div class="p-4 hover:bg-slate-800 transition">
+
+                <div class="flex gap-3">
+
+                    <div
+                        class="w-10 h-10 rounded-xl bg-yellow-500/20 flex items-center justify-center">
+
+                        ⚡
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-medium">
+                            System Updated
+                        </h4>
+
+                        <p class="text-slate-400 text-sm">
+                            Nexora AI upgraded successfully.
+                        </p>
+
+                        <span class="text-xs text-slate-500">
+                            Yesterday
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+
+        <div class="p-4 border-t border-slate-800">
+
+            <button
+                class="w-full py-3 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-black font-semibold transition">
+
+                View All Notifications
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>

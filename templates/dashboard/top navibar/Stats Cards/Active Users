@@ -1,0 +1,43 @@
+<!-- ACTIVE USERS CARD -->
+<div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 shadow-xl">
+
+    <div class="flex items-center justify-between">
+
+        <!-- Left side -->
+        <div>
+            <p class="text-slate-400 text-sm">
+                Active Users
+            </p>
+
+            <h2 class="text-3xl font-bold text-green-400 mt-1">
+                {{ active_users }}
+            </h2>
+        </div>
+
+        <!-- Icon -->
+        <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-green-500/20">
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 class="h-6 w-6 text-green-400"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 100-8 4 4 0 000 8zm6 0a4 4 0 100-8 4 4 0 000 8z"/>
+            </svg>
+        </div>
+
+    </div>
+
+    <!-- small status -->
+    <div class="mt-4 flex items-center gap-2 text-sm text-slate-400">
+
+        <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+
+        <span>Currently active users in system</span>
+
+    </div>
+
+</div>

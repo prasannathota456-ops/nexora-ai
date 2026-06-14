@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nexora AI - Login</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#020617;
+}
+</style>
+
+</head>
+
+<body class="min-h-screen flex items-center justify-center text-white">
+
+<div class="w-full max-w-md">
+
+<div class="bg-slate-900 border border-slate-800 rounded-3xl p-10 shadow-2xl">
+
+<div class="text-center mb-8">
+
+<div class="w-16 h-16 bg-cyan-500 rounded-2xl flex items-center justify-center text-black text-2xl font-black mx-auto mb-4">
+N
+</div>
+
+<h1 class="text-3xl font-bold">
+Nexora <span class="text-cyan-400">AI</span>
+</h1>
+
+<p class="text-slate-400 mt-2">
+Login to your account
+</p>
+
+</div>
+
+<form method="POST" action="/login">
+
+<input
+type="email"
+name="email"
+placeholder="Enter Email"
+required
+class="w-full p-4 bg-slate-800 border border-slate-700 rounded-xl mb-4 outline-none focus:border-cyan-500">
+
+<input
+type="password"
+name="password"
+placeholder="Enter Password"
+required
+class="w-full p-4 bg-slate-800 border border-slate-700 rounded-xl mb-6 outline-none focus:border-cyan-500">
+
+<button
+type="submit"
+class="w-full bg-cyan-500 text-black font-bold py-4 rounded-xl hover:bg-cyan-400 transition">
+Login
+</button>
+
+</form>
+
+<div class="text-center mt-6">
+
+<p class="text-slate-400">
+Don't have an account?
+<a href="/signup" class="text-cyan-400 font-semibold">
+Signup
+</a>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
